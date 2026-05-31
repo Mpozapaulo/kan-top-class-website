@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | KAN Top Class Constructors</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:#0a0a0a;
+color:white;
+}
+.logo img{
+    height:150px;
+    width:auto;
+}
+
+.hero{
+height:50vh;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+color:#ff8c00;
+text-shadow:0 0 20px #ff8c00;
+}
+
+.hero p{
+font-size:20px;
+margin-top:10px;
+}
+
+.gallery-section{
+padding:80px 8%;
+}
+
+.gallery-title{
+text-align:center;
+font-size:40px;
+margin-bottom:15px;
+color:#ff8c00;
+}
+
+.gallery-subtitle{
+text-align:center;
+color:#ccc;
+margin-bottom:50px;
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.gallery-item{
+overflow:hidden;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,140,0,0.3);
+transition:.4s;
+}
+
+.gallery-item:hover{
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(255,140,0,.6);
+}
+
+.gallery-item img{
+width:100%;
+height:280px;
+object-fit:cover;
+transition:.5s;
+}
+
+.gallery-item:hover img{
+transform:scale(1.1);
+}
+
+.caption{
+padding:20px;
+}
+
+.caption h3{
+color:#ff8c00;
+margin-bottom:10px;
+}
+
+.caption p{
+color:#ddd;
+line-height:1.6;
+}
+
+.cta{
+margin-top:80px;
+text-align:center;
+padding:60px 30px;
+background:linear-gradient(135deg,#ff8c00,#ff6500);
+border-radius:25px;
+}
+
+.cta h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.cta p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.cta a{
+display:inline-block;
+padding:15px 35px;
+background:white;
+color:#ff6500;
+text-decoration:none;
+font-weight:bold;
+border-radius:50px;
+transition:.3s;
+}
+
+.cta a:hover{
+transform:scale(1.05);
+}
+
+footer{
+margin-top:80px;
+background:#000;
+padding:25px;
+text-align:center;
+color:#999;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">
+    <img src="images/logo.png" alt="KAN Logo">
+</div>
+ <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contacts.html">Contact</a>
+
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>PROJECT GALLERY</h1>
+<p>Showcasing Excellence in Construction</p>
+</div>
+</section>
+
+<section class="gallery-section">
+
+<h2 class="gallery-title">Our Recent Work</h2>
+<p class="gallery-subtitle">
+A collection of projects completed by KAN Top Class Constructors Company Limited.
+</p>
+
+<div class="gallery-grid">
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd">
+<div class="caption">
+<h3>Commercial Building</h3>
+<p>Modern commercial construction project completed to high industry standards.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab">
+<div class="caption">
+<h3>Modern Apartments</h3>
+<p>Luxury residential apartment construction project.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952">
+<div class="caption">
+<h3>Road Construction</h3>
+<p>Infrastructure development and road construction works.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+<div class="caption">
+<h3>Renovation Project</h3>
+<p>Transformation of old structures into modern facilities.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a">
+<div class="caption">
+<h3>Site Development</h3>
+<p>Professional site preparation and foundation works.</p>
+</div>
+</div>
+
+<div class="gallery-item">
+<img src="https://images.unsplash.com/photo-1541976590-713941681591">
+<div class="caption">
+<h3>Engineering Excellence</h3>
+<p>Delivering strong foundations for a stronger future.</p>
+</div>
+</div>
+
+</div>
+
+<div class="cta">
+<h2>Ready To Build With Us?</h2>
+<p>
+KAN Top Class Constructors Company Limited is ready to turn your vision into reality.
+</p>
+
+<a href="contact.html">Contact Us</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 KAN Top Class Constructors Company Limited | Strong Foundations, Strong Future
+ <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Projects</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+
+</nav>
+</footer>
+
+</body>
+</html>
